@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { getAllContracts } from '../services/api';
-import { FileText, ChevronRight, AlertTriangle } from 'lucide-react';
+import { FileText, ChevronRight } from 'lucide-react';
 
 export default function History() {
     const [contracts, setContracts] = useState([]);

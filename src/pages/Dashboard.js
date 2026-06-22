@@ -6,7 +6,7 @@ import {
     BarChart, Bar, XAxis, YAxis, CartesianGrid, Legend
 } from 'recharts';
 import { getAllReports, getAllContracts } from '../services/api';
-import { FileText, AlertTriangle, CheckCircle, Clock } from 'lucide-react';
+import { FileText } from 'lucide-react';
 
 const COLORS = { HIGH: '#f85149', MEDIUM: '#e3b341', LOW: '#3fb950' };
 

@@ -1,7 +1,7 @@
 // src/pages/Analyze.js
 import React, { useState, useRef } from 'react';
 import { analyzeContract } from '../services/api';
-import { Upload, FileText, CheckCircle, Loader, AlertCircle } from 'lucide-react';
+import { Upload, CheckCircle, AlertCircle } from 'lucide-react';
 
 const STEPS = [
     { id: 1, label: '📄 Parse PDF' },
